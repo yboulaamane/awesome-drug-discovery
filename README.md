@@ -242,6 +242,9 @@ Computational methods for identifying and developing new drug candidates.
 - [AMBER](https://ambermd.org/) - Suite for biomolecular simulations and free energy calculations.
 - [Desmond](https://www.deshawresearch.com/resources.html) - GPU-accelerated MD engine for high-performance simulations.
 
+### Enhanced Sampling
+- [PLUMED](https://www.plumed.org/) - Plugin for enhanced sampling and free energy calculations in molecular dynamics.
+
 ### Topology and Force Field Tools
 - [CGenFF](https://cgenff.silcsbio.com/) - CHARMM force field parametrization of drug-like molecules.
 - [SwissParam](https://www.swissparam.ch/) - Rapid generation of CHARMM-compatible parameters for small organic molecules.
