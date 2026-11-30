@@ -341,6 +341,7 @@ Computational methods for identifying and developing new drug candidates.
 - [Neurosnap](https://neurosnap.ai/) - Web platform providing no-code interfaces to bioinformatics and ML tools including AlphaFold.
 - [PyChem-Pro](https://github.com/vijaymasand/PyChem-Pro) - Pure-Python desktop application for molecular visualization, geometry optimization, and cheminformatics.
 - [rdkit-agent](https://github.com/scottmreed/rdkit-agent) - Agent-first cheminformatics CLI powered by RDKit WASM for structure validation and format conversion.
+- [AI Science Tracker](https://aisciencetracker.org/) - Open catalog of AI-enabled research results, including drug and molecule discovery, each with source paper, date and evidence level (CC BY 4.0, CSV/JSON/API).
 
 ## Learning Resources
 
