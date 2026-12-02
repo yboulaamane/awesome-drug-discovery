@@ -336,6 +336,8 @@ Computational methods for identifying and developing new drug candidates.
 - [biopipelines](https://github.com/locbp-uzh/biopipelines) - Modular Python framework for automated computational protein and ligand engineering workflows on SLURM clusters.
 - [CHEESE](https://cheese.deepmedchem.com/) - AI-driven interactive tool for analyzing chemical spaces and optimizing hit compounds.
 - [chembl_webresource_client](https://github.com/chembl/chembl_webresource_client) - Official Python client library for programmatic access to the ChEMBL database API.
+- [clinicaltrials-gov-biotech-studies-mcp](https://github.com/theluckystrike/clinicaltrials-gov-biotech-studies-mcp) - Open-source MCP server for querying ClinicalTrials.gov v2 biotech and clinical studies from AI agents.
+- [fda-drug-device-recalls-openfda-mcp](https://github.com/theluckystrike/fda-drug-device-recalls-openfda-mcp) - Open-source MCP server for querying openFDA drug and medical device recalls and enforcement reports from AI agents.
 - [ChemIllusion MCP](https://chemillusion.com/mcp-server) - Model Context Protocol server providing language models with tools for generating and analyzing molecular data.
 - [ComProScanner](https://github.com/slimeslab/ComProScanner) - Pipeline for automated large-scale profiling and screening of chemical compounds against protein targets.
 - [NAMI](https://github.com/mqcomplab/NAMI) - Computational tool for clustering and evaluating differences across molecular datasets.
