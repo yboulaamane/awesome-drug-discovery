@@ -23,6 +23,7 @@ Computational methods for identifying and developing new drug candidates.
 - [Interaction Analysis and Visualization](#interaction-analysis-and-visualization)
 - [Molecular Dynamics and Simulation](#molecular-dynamics-and-simulation)
   - [Engines](#engines)
+  - [Enhanced Sampling](#enhanced-sampling)
   - [Topology and Force Field Tools](#topology-and-force-field-tools)
   - [Analysis Tools](#analysis-tools)
 - [Synthesis and Retrosynthesis Planning](#synthesis-and-retrosynthesis-planning)
