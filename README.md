@@ -91,6 +91,7 @@ Computational methods for identifying and developing new drug candidates.
 - [ClinicalTrials.gov](https://clinicaltrials.gov/) - Comprehensive registry and results database for clinical studies involving human participants.
 - [CovalentInDB (CIDB)](https://cadd.zju.edu.cn/cidb/) - A comprehensive database dedicated to covalent inhibitors, targets, and experimental data.
 - [HSADab](https://github.com/proszxppp/HSADab) - Database of binding thermodynamics, structures, and docking data for human serum albumin.
+- [Precedia](https://precedia.bio) - Free search and open dataset of nonclinical toxicology precedent from FDA and EMA reviews, with verbatim quotes and page numbers.
 
 ## Target and Protein Data
 
