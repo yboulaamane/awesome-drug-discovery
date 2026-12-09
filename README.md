@@ -91,6 +91,7 @@ Computational methods for identifying and developing new drug candidates.
 - [ClinicalTrials.gov](https://clinicaltrials.gov/) - Comprehensive registry and results database for clinical studies involving human participants.
 - [CovalentInDB (CIDB)](https://cadd.zju.edu.cn/cidb/) - A comprehensive database dedicated to covalent inhibitors, targets, and experimental data.
 - [HSADab](https://github.com/proszxppp/HSADab) - Database of binding thermodynamics, structures, and docking data for human serum albumin.
+- [Clinical Trial Failures](https://clinicaltrialfailures.com/) - Terminated, withdrawn and suspended clinical trials labelled by why they stopped, such as efficacy, safety or recruitment.
 
 ## Target and Protein Data
 
