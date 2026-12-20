@@ -141,6 +141,7 @@ Computational methods for identifying and developing new drug candidates.
 - [Polypharmacology Browser PPB3](https://ppb3.gdb.tools/) - Deep learning tool predicting off-target effects and polypharmacology for bioactive molecules.
 - [Drug-Target Interaction Explorer](https://github.com/yashhhhhhhhh504/Drug-Target-Interaction-Explorer) - Dashboard for exploring and visualizing drug-target interaction networks.
 - [OREVID](https://orevid.org/) - Ranks existing drugs for each disease on a biomedical knowledge graph and shows the evidence behind every candidate, with an open repurposing benchmark ([OREVID-bench](https://huggingface.co/datasets/orevid/orevid-bench)).
+- [Vitiligo Initiative](https://github.com/recepsirin/vitiligo-initiative) - Open-source vitiligo target-validation and topical drug-repurposing platform integrating human skin single-cell/spatial evidence, Open Targets genetics, ChEMBL 37 kinase selectivity, and RDKit permeation benchmarks.
 
 ## Ligand Design and Optimization
 
