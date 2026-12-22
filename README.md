@@ -141,6 +141,7 @@ Computational methods for identifying and developing new drug candidates.
 - [Polypharmacology Browser PPB3](https://ppb3.gdb.tools/) - Deep learning tool predicting off-target effects and polypharmacology for bioactive molecules.
 - [Drug-Target Interaction Explorer](https://github.com/yashhhhhhhhh504/Drug-Target-Interaction-Explorer) - Dashboard for exploring and visualizing drug-target interaction networks.
 - [OREVID](https://orevid.org/) - Ranks existing drugs for each disease on a biomedical knowledge graph and shows the evidence behind every candidate, with an open repurposing benchmark ([OREVID-bench](https://huggingface.co/datasets/orevid/orevid-bench)).
+- [Open Medical Reasoning (WHO ATC DDI Engine)](https://github.com/neurosymbolic-ai/open-medical-reasoning/tree/main/who-atc-clinical-drug-interaction-safety) - CC-BY-4.0 pharmacology knowledge graph and deterministic Datalog rule engine covering 7,536 WHO ATC codes, 34,658 RDF/SKOS triples, and multi-source drug-drug interaction contraindications.
 
 ## Ligand Design and Optimization
 
