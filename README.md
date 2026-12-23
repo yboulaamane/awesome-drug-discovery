@@ -136,6 +136,7 @@ Computational methods for identifying and developing new drug candidates.
 - [ChEA3](https://maayanlab.cloud/chea3/) - Transcription factor enrichment tool integrating ChIP-seq, co-expression, and perturbation datasets.
 - [miRDB](https://mirdb.org/) - Predicts functional microRNA targets using machine learning and high-throughput data.
 - [Venny 2.1](https://bioinfogp.cnb.csic.es/tools/venny/) - A web tool for comparing lists using Venn diagrams. (Unreachable when checked in Nov 2026.)
+- [PaperBanana Venn Diagram Maker](https://paper-banana.org/research-tools/venn-diagram-maker) - Browser tool that finds the overlaps between three pasted target or gene lists and exports a three-circle Venn diagram as SVG or PNG.
 - [OMIM](https://www.omim.org/) - Authoritative compendium of human genes and their relationship to genetic variation and phenotypic expression.
 - [PharmGKB](https://pgx-db.org/target_lookup/) - Pharmacogenomics resource exploring genetic variation impacts on drug response and molecular targets.
 - [Polypharmacology Browser PPB3](https://ppb3.gdb.tools/) - Deep learning tool predicting off-target effects and polypharmacology for bioactive molecules.
