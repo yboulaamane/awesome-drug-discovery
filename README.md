@@ -122,6 +122,7 @@ Computational methods for identifying and developing new drug candidates.
 - [OpenFold Portal](https://portal.openfold.omsf.io/) - Cloud portal for predicting 3D protein structures using the open-source OpenFold model.
 - [RFdiffusion](https://github.com/RosettaCommons/RFdiffusion) - Open-source method for de novo protein design using structure-guided diffusion models.
 - [Melodia](https://github.com/rwmontalvao/Melodia_py) - Python library for analyzing and comparing protein structure shapes via differential geometry.
+- [FastaToPDB](https://fastatopdb.com/) - Free web server that predicts protein structures from FASTA (AlphaFold DB or Boltz-2) and compares models with experimental PDB entries.
 
 ## Network Pharmacology
 - [GeneCards](https://www.genecards.org/) - Human gene database with genomic, proteomic, and clinical data.
