@@ -89,6 +89,7 @@ Computational methods for identifying and developing new drug candidates.
 - [canSAR](https://cansar.ai/) - Integrative cancer knowledgebase aggregating molecular, genetic, and structural data for drug target identification.
 - [CDD Vault](https://www.collaborativedrug.com/public-access-cdd-vault) - Hosted informatics platform providing public access to aggregated drug discovery data.
 - [ClinicalTrials.gov](https://clinicaltrials.gov/) - Comprehensive registry and results database for clinical studies involving human participants.
+- [What AI Did for Each Drug in Human Trials](https://newscience.ac/ai-designed-drugs) - Open dataset of 141 AI-linked drugs in human trials, each with the source sentence that says whether AI designed the molecule, chose the target or only read a screen.
 - [CovalentInDB (CIDB)](https://cadd.zju.edu.cn/cidb/) - A comprehensive database dedicated to covalent inhibitors, targets, and experimental data.
 - [HSADab](https://github.com/proszxppp/HSADab) - Database of binding thermodynamics, structures, and docking data for human serum albumin.
 
