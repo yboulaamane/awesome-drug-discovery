@@ -342,6 +342,7 @@ Computational methods for identifying and developing new drug candidates.
 - [Neurosnap](https://neurosnap.ai/) - Web platform providing no-code interfaces to bioinformatics and ML tools including AlphaFold.
 - [PyChem-Pro](https://github.com/vijaymasand/PyChem-Pro) - Pure-Python desktop application for molecular visualization, geometry optimization, and cheminformatics.
 - [rdkit-agent](https://github.com/scottmreed/rdkit-agent) - Agent-first cheminformatics CLI powered by RDKit WASM for structure validation and format conversion.
+- [litmus-bio](https://github.com/jpetrich/litmus-bio) - CPU-only CLI, Python API, and MCP server for pre-wet-lab hit triage (PubChem BioAssay, ChEMBL, BindingDB, RCSB PDB, assay interference) and virtual-screening benchmark shortcut auditing.
 
 ## Learning Resources
 
