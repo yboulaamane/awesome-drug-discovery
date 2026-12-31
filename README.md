@@ -333,6 +333,8 @@ Computational methods for identifying and developing new drug candidates.
 - [Datagrok](https://datagrok.ai/) - Environment for working with chemical data, covering full-range of tasks from data access to de novo design.
 - [AssayCurveFit](https://assaycurvefit.com/) - Web application for processing dose-response data and generating IC50/EC50 curve fits.
 - [AssayCurveFit (GitHub)](https://github.com/yapici/assaycurvefit) - Source repository for IC50/EC50 calculation from biochemical assays.
+- [IC50 Calculator](https://ic50.jarbaslabs.dev/) - Browser-based 4PL dose-response fitting that reports IC50/EC50 with 95% confidence interval and Hill slope and exports journal-sized SVG/PNG figures.
+- [IC50 Calculator (GitHub)](https://github.com/jarbaslabs/ic50-calculator) - MIT-licensed source of the in-browser IC50/EC50 4PL calculator.
 - [biopipelines](https://github.com/locbp-uzh/biopipelines) - Modular Python framework for automated computational protein and ligand engineering workflows on SLURM clusters.
 - [CHEESE](https://cheese.deepmedchem.com/) - AI-driven interactive tool for analyzing chemical spaces and optimizing hit compounds.
 - [chembl_webresource_client](https://github.com/chembl/chembl_webresource_client) - Official Python client library for programmatic access to the ChEMBL database API.
