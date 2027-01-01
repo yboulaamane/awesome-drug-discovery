@@ -38,6 +38,7 @@ Computational methods for identifying and developing new drug candidates.
 - [Learning Resources](#learning-resources)
   - [Free Courses](#free-courses)
   - [Blogs](#blogs)
+  - [Platform Directories](#platform-directories)
   - [Instructional Notebooks](#instructional-notebooks)
 - [Labs and Research Groups](#labs-and-research-groups)
 
@@ -383,6 +384,10 @@ Computational methods for identifying and developing new drug candidates.
 - [DeepMedChem](https://www.deepmedchem.com/) - AI-powered insights, tool reviews, and workflows for modern drug discovery.
 - [The Data Chemist's Handbook](https://data-chemist-handbook.github.io/) - A curated handbook with guidelines, code snippets, and tools for data-driven chemistry.
 - [Awesome Learning Digital Chemistry](https://github.com/mlederbauer/awesome-learning-digital-chemistry) - Curated compilation of resources for learning digital chemistry, including courses, tutorials, and books.
+
+### Platform Directories
+
+- [AI Drug Discovery Platforms](https://aidrugdiscoveryplatforms.com/) - Filterable directory of 21 AI drug-discovery platforms with a downloadable CSV and prospective-evaluation guides.
 
 ### Instructional Notebooks
 - [DeepChem Tutorials](https://github.com/deepchem/deepchem/tree/master/examples/tutorials) - Comprehensive set of tutorials covering deep learning for chemistry, biology, and materials science.
