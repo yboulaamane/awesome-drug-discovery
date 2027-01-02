@@ -39,6 +39,7 @@ Computational methods for identifying and developing new drug candidates.
   - [Free Courses](#free-courses)
   - [Blogs](#blogs)
   - [Instructional Notebooks](#instructional-notebooks)
+  - [Conferences and Events](#conferences-and-events)
 - [Labs and Research Groups](#labs-and-research-groups)
 
 ## Databases and Chemical Libraries
@@ -393,6 +394,9 @@ Computational methods for identifying and developing new drug candidates.
 - [Fingerprint Generator Tutorial](https://greglandrum.github.io/rdkit-blog/posts/2023-01-18-fingerprint-generator-tutorial.html) - RDKit blog tutorial on generating and manipulating molecular fingerprints.
 - [how-to-train-your-chemeleon](https://github.com/JacksonBurns/how-to-train-your-chemeleon) - Tutorial and framework for training chemical machine learning models.
 - [rdkit-tips-and-tricks](https://github.com/mohamedzaghloul-lab638/rdkit-tips-and-tricks-/tree/main) - Practical snippets and examples for the RDKit cheminformatics toolkit.
+
+### Conferences and Events
+- [HealthMeetups Pharma & Drug Discovery](https://healthmeetups.com/conferences/pharma/) - Open calendar of drug discovery, medicinal chemistry, and pharma conferences (including Drug Discovery Chemistry, ELRIG Drug Discovery, Discovery on Target, and SLAS) with subscribable .ics feeds.
 
 ## Labs and Research Groups
 
